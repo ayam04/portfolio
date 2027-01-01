@@ -143,7 +143,7 @@ const AboutSection = () => {
               I build 0 to 1 at early-stage startups and now consult through{" "}
               <span className="text-ink font-normal">oorik Technologies</span>. I also author{" "}
               <span className="text-ink font-normal">fya</span>, an open-source security scanner with
-              800+ downloads, and have 18 merged upstream pull requests.
+              5,900+ downloads, and have 63 merged upstream pull requests.
             </p>
           </div>
         </div>

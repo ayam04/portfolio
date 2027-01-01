@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Ayamullah Khan - Resume</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Calibri, "Segoe UI", Arial, sans-serif; color: #16181d; font-size: 10.2pt; line-height: 1.34; }
+  a { color: #16181d; text-decoration: none; }
+  .name { font-size: 24pt; font-weight: 700; letter-spacing: 0.02em; margin: 0; }
+  .headline { font-size: 10.8pt; font-weight: 600; margin-top: 2px; }
+  .contact { font-size: 9.3pt; margin-top: 4px; color: #2b2f38; }
+  .contact span { white-space: nowrap; }
+  .contact .sep { color: #8a8f99; padding: 0 4px; }
+  h2 { font-size: 9.8pt; text-transform: uppercase; letter-spacing: 0.01em; margin: 12px 0 5px; padding-bottom: 3px; border-bottom: 1.2px solid #16181d; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-title { font-weight: 700; font-size: 10.6pt; }
+  .company { font-weight: 600; }
+  .period { font-weight: 600; white-space: nowrap; }
+  .place { font-size: 9.3pt; color: #3c414c; margin-top: 0; margin-bottom: 2px; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin: 0 0 2.6px; padding-left: 1px; }
+  p { margin: 0; }
+  .skills p { margin: 0 0 2.6px; }
+  .skills b { font-weight: 700; }
+  .job { margin-bottom: 7px; page-break-inside: avoid; }
+  .proj { margin-bottom: 6px; page-break-inside: avoid; }
+  .proj-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .proj-title { font-weight: 700; }
+  .proj-stack { font-weight: 600; font-size: 9.2pt; white-space: nowrap; }
+  .proj-links { font-size: 9.2pt; color: #3c414c; margin-top: 0; }
+  .edu { margin-bottom: 3px; }
+  .edu b { font-weight: 700; }
+  .page-break { page-break-before: always; }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="row">
+      <h1 class="name">AYAMULLAH KHAN</h1>
+    </div>
+    <div class="headline">Full-Stack and AI Engineer &nbsp;|&nbsp; Go, TypeScript, Python</div>
+    <div class="contact">
+      <span>Delhi, India</span><span class="sep">|</span>
+      <span>ayamullahkhan04@gmail.com</span><span class="sep">|</span>
+      <span>+91 8530044774</span><span class="sep">|</span>
+      <span>linkedin.com/in/ayam04</span><span class="sep">|</span>
+      <span>github.com/ayam04</span><span class="sep">|</span>
+      <span>ayamk.in</span>
+    </div>
+  </header>
+
+  <h2>Summary</h2>
+  <p>Software engineer with 3 years shipping production systems end to end in Go, TypeScript and Python, from data model and API design through deployment and monitoring. Built 0 to 1 at three early-stage startups: an AI learning platform on a Go backend reaching 10,000+ students, agent orchestration processing 15,000+ submissions, and real-time voice AI at 1.5-second latency for 500 daily users. Now consulting for HRtech, Edtech and services clients, with a multi-tenant SaaS ERP and a restaurant POS in production and 63 merged upstream pull requests in Go, Python and TypeScript. Author of fya, an open source security scanner with 5,900+ downloads and 43 GitHub stars.</p>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <p><b>Languages:</b> Go, TypeScript, Python, JavaScript, SQL, Dart</p>
+    <p><b>Backend and APIs:</b> Go (Cloud Functions, Cloud Run), Node.js (Hono, Next.js), FastAPI, REST and OpenAPI-first design, oapi-codegen, webhooks and idempotency, background workers, asynchronous processing</p>
+    <p><b>Databases:</b> PostgreSQL, SQLite, Drizzle ORM, schema design, incremental migrations, indexing, row-level security, MongoDB, Firestore, vector search</p>
+    <p><b>Frontend and Mobile:</b> React, Next.js, Vite, Tailwind CSS, Flutter</p>
+    <p><b>AI and LLM Engineering:</b> Agentic workflows, RAG, embeddings and re-ranking, LLM evals, prompt engineering, OpenAI API, Google Gemini API, LangChain, Whisper, speaker diarization</p>
+    <p><b>Cloud and Infrastructure:</b> AWS, GCP (Cloud Run, Cloud Functions, Firestore), Docker, Railway, Vercel, Cloudflare R2, GitHub Actions CI/CD, Sentry</p>
+    <p><b>Engineering Practice:</b> Go testing, pytest, vitest, test-driven development, code review, technical design docs, Claude Code and AI-assisted development</p>
+  </div>
+
+  <h2>Work Experience</h2>
+
+  <div class="job">
+    <div class="row">
+      <div><span class="job-title">Founding Engineer and Software Consultant</span>, <span class="company">oorik Technologies</span></div>
+      <div class="period">Jun 2026 - Present</div>
+    </div>
+    <div class="place">Delhi, India (remote clients)</div>
+    <ul>
+      <li>Consult for HRtech and Edtech clients on LLM features and backend services, taking scoped work from technical design through deployment and monitoring.</li>
+      <li>Built oorik ERP (erp.oorik.in), a multi-tenant SaaS ERP for Indian SMBs, from an empty repo to production: Hono API on PostgreSQL with Drizzle, 22 incremental migrations including row-level tenant isolation, Better Auth organisations, Razorpay subscription billing, 200+ vitest files gating CI, deployed on Railway and Vercel.</li>
+      <li>Delivered a restaurant POS, kitchen display and online ordering stack for a Noida quick-service restaurant as a fixed-scope contract: Turborepo monorepo of 13 packages, GST-correct pricing engine, Razorpay UPI and Pine Labs card-terminal integrations, WhatsApp receipts with a retry worker, idempotent webhooks, Sentry error tracking.</li>
+      <li>Contributed 63 merged upstream pull requests across Go, Python and TypeScript projects including hflow, Orbit, Keploy and RAGFlow, with 19 more open across LlamaIndex, google-cloud-python, Hoppscotch, Chatwoot, Documenso, Omnivore, Onyx and Unstructured; each a root-caused fix or feature shipped with regression tests.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row">
+      <div><span class="job-title">Software Development Engineer</span>, <span class="company">myAIcademy</span></div>
+      <div class="period">Feb 2026 - Jun 2026</div>
+    </div>
+    <div class="place">Hybrid, Dubai, UAE</div>
+    <ul>
+      <li>Owned a Flutter and web AI-learning platform end to end, from Go backend services through release, reaching 10,000+ students onboarded and 50,000+ learning sessions.</li>
+      <li>Worked across Go services on Google Cloud Run and Cloud Functions with Firestore behind an OpenAPI-first REST API (70+ endpoints generated with oapi-codegen) and Dockerised Python content services.</li>
+      <li>Built a course automation pipeline that generates and ships persona-targeted courses within a 72-hour SLA of a new AI tool launch, replacing a fully manual authoring process.</li>
+      <li>Built the customer outreach system on Customer.io, lifting user retention by 8%.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row">
+      <div><span class="job-title">AI Engineer</span>, <span class="company">Peach</span></div>
+      <div class="period">May 2025 - Jan 2026</div>
+    </div>
+    <div class="place">Delhi, India</div>
+    <ul>
+      <li>Led AI backend and agent orchestration for a learning platform, processing 15,000+ submissions in production.</li>
+      <li>Built an automated grading system that scored 5,000+ worksheets at 92% rubric accuracy, removing manual review from the critical path.</li>
+      <li>Shipped image and video analysis pipelines adopted by 20+ NGO partners for field-submitted media.</li>
+      <li>Engineered live agentic workflows with multi-turn context management that generate personalized learning paths, cutting manual intervention per session by 60%.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row">
+      <div><span class="job-title">GenAI Engineer</span>, <span class="company">HYRGPT</span></div>
+      <div class="period">May 2024 - May 2025</div>
+    </div>
+    <div class="place">Remote</div>
+    <ul>
+      <li>Built a production voice AI assistant handling real-time Hinglish conversations at 1.5-second end-to-end latency for 500 daily active users, used live in recruitment screening calls.</li>
+      <li>Cut LLM inference cost by 60% by introducing a RAG pipeline over curated datasets, custom scrapers, and prompt iteration driven by offline evals.</li>
+      <li>Implemented a resume retrieval and ranking system using vector embeddings with metadata filtering and relevance heuristics, returning recruiter shortlists in real time.</li>
+      <li>Designed a speech-to-text and summarization pipeline with speaker diarization and asynchronous inference, cutting transcript turnaround by 70%.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row">
+      <div><span class="job-title">AI Research Intern</span>, <span class="company">Sultan Qaboos University</span></div>
+      <div class="period">Jun 2024 - Aug 2024</div>
+    </div>
+    <div class="place">Muscat, Oman</div>
+    <ul>
+      <li>Developed a career recommendation system combining psychometric signals, structured user data, and LLM reasoning, evaluated across cultural contexts with multimodal inputs.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row">
+      <div><span class="job-title">Research Intern</span>, <span class="company">CSIR-IHBT</span></div>
+      <div class="period">May 2024 - Jun 2024</div>
+    </div>
+    <div class="place">Palampur, India</div>
+    <ul>
+      <li>Built a React clinical analytics dashboard for Alzheimer's screening experiments, pairing real-time visualization with authenticated access to patient-level data.</li>
+      <li>Optimized the lab website across frontend and backend, improving page-load performance by 60%.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="proj">
+    <div class="proj-head"><div class="proj-title">fya, open source application security scanner</div><div class="proj-stack">Python, PyPI</div></div>
+    <div class="proj-links">fya.ayamk.in &nbsp;|&nbsp; github.com/ayam04/fya</div>
+    <ul>
+      <li>Built and published a dynamic application security scanner (DAST) to PyPI with 58 checks mapped to the OWASP Top 10, OWASP MASVS, and CWE, scanning running servers, Android APKs, and source directories from one command.</li>
+      <li>Grew adoption to 5,900+ downloads and 43 GitHub stars; orchestrates Nuclei, Nikto, sqlmap, nmap, and testssl when present, emitting SARIF, HTML, and JSON reports with CI-ready exit codes.</li>
+      <li>Maintained it as a production package: Docker image, a 14-module pytest suite with coverage, and three GitHub Actions workflows covering CI and automated PyPI publishing.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-head"><div class="proj-title">tech-doc-ocr, document delta and grounded chat over drawing revisions</div><div class="proj-stack">Python, OCR, LLM</div></div>
+    <div class="proj-links">github.com/ayam04/tech-doc-ocr</div>
+    <ul>
+      <li>Ingests native PDF, scanned PDF (OCR) and DXF revisions of engineering drawings behind one adapter interface, computes a located, confidence-scored delta, renders a redline overlay, and answers questions over both revisions with citations.</li>
+      <li>Eval harness gated against a committed baseline: 0.91 precision at 0.97 recall on production P&amp;IDs, 100% grounded answers with zero invalid citations over the labelled question set.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu"><b>B.Tech in Computer Science</b>, Manipal University Jaipur - Jaipur, India</div>
+  <div class="edu"><b>Diploma in Data Science</b>, Indian Institute of Technology Madras Online</div>
+
+</body>
+</html>

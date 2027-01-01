@@ -41,3 +41,5 @@ Sitemap: https://ayamk.in/sitemap.xml
 #   https://ayamk.in/llms.txt
 # Full content (everything, in plain markdown) at:
 #   https://ayamk.in/llms-full.txt
+# Agent guide (who this is, how to reach him, structured snapshot):
+#   https://ayamk.in/agents.md

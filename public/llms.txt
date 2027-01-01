@@ -21,15 +21,17 @@ The site is one page (https://ayamk.in) with anchored sections:
 
 ## Selected work
 - [oorik ERP](https://erp.oorik.in) - multi-tenant SaaS ERP for Indian SMBs
-- [fya](https://github.com/ayam04/fya) - open-source security scanner, 58 checks, 800+ downloads, 42 GitHub stars
+- [fya](https://github.com/ayam04/fya) - open-source security scanner, 58 checks, 5,900+ downloads, 43 GitHub stars
 - [tech-doc-ocr](https://github.com/ayam04/tech-doc-ocr) - document delta and grounded chat over drawing revisions
 - [Deal Dossier Generator](https://dossier.ayamk.in) - Gemini with Google Search grounding
 - [LeetLingo](https://leetlingo.site/) - AI interview-prep platform
 - [Multi-Agent RAG Customer Support](https://github.com/ayam04/multi-rag-customer-support) - MongoDB + FAISS + OpenAI
 
 ## Links
+- Agent guide: https://ayamk.in/agents.md
 - Full content: https://ayamk.in/llms-full.txt
 - Resume: https://ayamk.in/resume.pdf
+- Resume (plain text): https://ayamk.in/resume.txt
 - GitHub: https://github.com/ayam04
 - LinkedIn: https://linkedin.com/in/ayam04
 - Email: ayamullahkhan04@gmail.com

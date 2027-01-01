@@ -11,7 +11,7 @@ const projectsData = [
     id: 1,
     title: "fya: Security Scanner",
     description:
-      "Open-source dynamic scanner that runs 58 OWASP-mapped checks across web apps, APKs, and source code, orchestrating nuclei, nikto, sqlmap, and nmap behind one command. 42 stars and published on PyPI.",
+      "Open-source dynamic scanner that runs 58 OWASP-mapped checks across web apps, APKs, and source code, orchestrating nuclei, nikto, sqlmap, and nmap behind one command. 43 stars, 5,900+ downloads and published on PyPI.",
     image: "/images/projects/fya.png",
     tag: ["All", "Security"],
     category: "Security",

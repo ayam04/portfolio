@@ -6,8 +6,8 @@ import Marquee from "./Marquee";
 const stats = [
   { value: 10000, suffix: "+", label: "Students onboarded", sub: "myAIcademy platform" },
   { value: 15000, suffix: "+", label: "Submissions processed", sub: "Agent orchestration at Peach" },
-  { value: 18, suffix: "", label: "Merged upstream PRs", sub: "Go, Python and TypeScript" },
-  { value: 800, suffix: "+", label: "fya downloads", sub: "Open-source security scanner" },
+  { value: 63, suffix: "", label: "Merged upstream PRs", sub: "Go, Python and TypeScript" },
+  { value: 5900, suffix: "+", label: "fya downloads", sub: "Open-source security scanner" },
 ];
 
 const Stat = ({ value, suffix, label, sub, index }) => {

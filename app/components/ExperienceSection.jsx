@@ -11,7 +11,7 @@ const roles = [
       "Consult for HRtech and Edtech clients on LLM features and backend services, taking scoped work from technical design through deployment and monitoring.",
       "Built oorik ERP (erp.oorik.in), a multi-tenant SaaS ERP for Indian SMBs, from an empty repo to production: Hono API on PostgreSQL with Drizzle, 22 incremental migrations including row-level tenant isolation, Better Auth organisations, Razorpay subscription billing, and 200+ vitest files gating CI, deployed on Railway and Vercel.",
       "Delivered a restaurant POS, kitchen display and online ordering stack for a Noida quick-service restaurant as a fixed-scope contract: Turborepo monorepo of 13 packages, GST-correct pricing engine, Razorpay UPI and Pine Labs card-terminal integrations, WhatsApp receipts with a retry worker, idempotent webhooks, Sentry error tracking.",
-      "Contributed 18 merged pull requests upstream to hflow, Orbit and RAGFlow, with 13 more open across Keploy (Go), LlamaIndex, google-cloud-python, Hoppscotch, Chatwoot, Documenso, Omnivore, Onyx and Unstructured; each a root-caused fix or feature shipped with regression tests.",
+      "Contributed 63 merged upstream pull requests across Go, Python and TypeScript projects including hflow, Orbit, Keploy and RAGFlow, with 19 more open across LlamaIndex, google-cloud-python, Hoppscotch, Chatwoot, Documenso, Omnivore, Onyx and Unstructured; each a root-caused fix or feature shipped with regression tests.",
     ],
   },
   {
