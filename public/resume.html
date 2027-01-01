@@ -7,7 +7,7 @@
   @page { size: A4; margin: 8mm 11mm; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
-  body { font-family: Calibri, "Segoe UI", Arial, sans-serif; color: #16181d; font-size: 9.5pt; line-height: 1.2; }
+  body { font-family: Calibri, "Segoe UI", Arial, sans-serif; color: #16181d; font-size: 9.1pt; line-height: 1.2; }
   a { color: #0b4f9c; text-decoration: underline; }
   .name { font-size: 21pt; font-weight: 700; letter-spacing: 0.01em; margin: 0; line-height: 1.05; }
   .headline { font-size: 9.6pt; font-weight: 600; margin-top: 2px; }
@@ -46,7 +46,7 @@
   </header>
 
   <h2>Summary</h2>
-  <p>Full-stack and AI engineer with 3 years shipping production systems end to end in Go, TypeScript and Python. Shipped 0 to 1 at three startups: a Go-backed AI learning platform reaching 10,000+ students, agent orchestration processing 15,000+ submissions, and real-time voice AI at 1.5-second latency for 500 daily users. Founding engineer at oorik Technologies with 63 merged upstream PRs and fya, an open-source security scanner with 5,900+ downloads and 43 GitHub stars.</p>
+  <p>Full-stack and AI engineer with 3 years shipping production systems end to end in Go, TypeScript and Python. Shipped 0 to 1 at three startups: a Go-backed AI learning platform reaching 10,000+ students, agent orchestration processing 15,000+ submissions, and real-time voice AI at 1.5-second latency for 500 daily users. Currently founding engineer at oorik Technologies, building recruit.oorik.in, a skills-first hiring platform; 63 merged upstream PRs and author of fya (5,900+ downloads, 43 GitHub stars).</p>
 
   <h2>Skills</h2>
   <div class="skills">
@@ -62,8 +62,8 @@
   <div class="job">
     <div class="row"><div><span class="job-title">Founding Engineer and Software Consultant</span>, <span class="company">oorik Technologies</span> <span class="place-inline">- Delhi, India (remote clients)</span></div><div class="period">Jun 2026 - Present</div></div>
     <ul>
-      <li>Built oorik ERP (<a href="https://erp.oorik.in">erp.oorik.in</a>), a multi-tenant SaaS ERP for Indian SMBs, from empty repo to production on Hono/TypeScript, PostgreSQL and Drizzle - 22 migrations with row-level tenant isolation and 200+ vitest files gating CI, deployed on Railway and Vercel.</li>
-      <li>Delivered a 13-package Turborepo restaurant POS, kitchen display and online ordering stack for a Noida QSR - GST-correct pricing, Razorpay UPI, Pine Labs terminals, WhatsApp receipts with a retry worker, idempotent webhooks and Sentry.</li>
+      <li>Built recruit.oorik.in, a two-sided, skills-first hiring platform for Indian tech companies, from empty repo to production on Next.js/TypeScript, PostgreSQL, Drizzle, Better Auth and Railway.</li>
+      <li>Built applicant ranking (match %, Strong / Good / Partial bands, matched vs missing must-haves), the contact lock (email, phone and resume unlock only in the final round), custom interview rounds on a drag-and-drop board, interview scheduling, coding rooms and stage-change emails.</li>
       <li>Contributed 63 merged upstream PRs (19 open) across Go, Python and TypeScript projects including hflow, Orbit, Keploy and RAGFlow - each a root-caused fix or feature shipped with regression tests.</li>
     </ul>
   </div>
@@ -108,16 +108,16 @@
   <h2>Projects</h2>
 
   <div class="proj">
-    <div class="row"><div><span class="job-title">fya</span>, open-source application security scanner <span class="place-inline">- Python, PyPI | <a href="https://fya.ayamk.in">fya.ayamk.in</a> | <a href="https://github.com/ayam04/fya">github.com/ayam04/fya</a></span></div></div>
+    <div class="row"><div><span class="job-title">recruit.oorik.in</span>, skills-first hiring platform for Indian tech companies <span class="place-inline">- Next.js, TypeScript, PostgreSQL, Drizzle, Railway | <a href="https://recruit.oorik.in">recruit.oorik.in</a></span></div></div>
     <ul>
-      <li>Built and published a DAST scanner to PyPI with 58 checks mapped to OWASP Top 10, MASVS and CWE, scanning servers, APKs and source - 5,900+ downloads and 43 GitHub stars. Orchestrates Nuclei, Nikto, sqlmap, nmap and testssl; emits SARIF, HTML and JSON; shipped with Docker, a 14-module pytest suite and CI/PyPI workflows.</li>
+      <li>Candidates join with one resume upload; companies post paid roles and see applicants ranked by match %, Strong / Good / Partial bands and matched vs missing must-haves; contact details unlock only in the final round; custom interview rounds, scheduling and coding rooms.</li>
     </ul>
   </div>
 
   <div class="proj">
-    <div class="row"><div><span class="job-title">tech-doc-ocr</span> - document delta and grounded Q&amp;A over PDF/OCR/DXF <span class="place-inline">| Python, OCR, LLM | <a href="https://github.com/ayam04/tech-doc-ocr">github.com/ayam04/tech-doc-ocr</a></span></div></div>
+    <div class="row"><div><span class="job-title">fya</span>, open-source application security scanner <span class="place-inline">- Python, PyPI | <a href="https://fya.ayamk.in">fya.ayamk.in</a> | <a href="https://github.com/ayam04/fya">github.com/ayam04/fya</a></span></div></div>
     <ul>
-      <li>Built ingestion for PDF, OCR and DXF drawing revisions behind one adapter; located, confidence-scored deltas with redline overlays and cited answers - 0.91 precision at 0.97 recall on production P&amp;IDs, 100% grounded answers.</li>
+      <li>Built and published a DAST scanner to PyPI with 58 checks mapped to OWASP Top 10, MASVS and CWE, scanning servers, APKs and source - 5,900+ downloads and 43 GitHub stars. Orchestrates Nuclei, Nikto, sqlmap, nmap and testssl; emits SARIF, HTML and JSON; shipped with Docker, a 14-module pytest suite and CI/PyPI workflows.</li>
     </ul>
   </div>
 
